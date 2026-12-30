@@ -1,0 +1,187 @@
+{
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "book": "Seventh-day Adventist Hymnal (1985)",
+      "count": 952,
+      "sizeKB": 867
+    },
+    {
+      "code": "es",
+      "label": "Español (Spanish)",
+      "book": "Himnario Adventista",
+      "count": 614,
+      "sizeKB": 470
+    },
+    {
+      "code": "fr",
+      "label": "Français (French)",
+      "book": "Hymnes et Louanges",
+      "count": 520,
+      "sizeKB": 391
+    },
+    {
+      "code": "pt",
+      "label": "Português (Portuguese)",
+      "book": "Hinário Adventista",
+      "count": 610,
+      "sizeKB": 487
+    },
+    {
+      "code": "ru",
+      "label": "Русский (Russian)",
+      "book": "Гимны надежды",
+      "count": 384,
+      "sizeKB": 412
+    },
+    {
+      "code": "sw",
+      "label": "Kiswahili (Swahili)",
+      "book": "Nyimbo za Kristo",
+      "count": 220,
+      "sizeKB": 148
+    },
+    {
+      "code": "ny",
+      "label": "Chichewa",
+      "book": "Khristu Mu Nyimbo",
+      "count": 350,
+      "sizeKB": 269
+    },
+    {
+      "code": "sn",
+      "label": "ChiShona (Shona)",
+      "book": "Kristu MuNzwiyo",
+      "count": 300,
+      "sizeKB": 221
+    },
+    {
+      "code": "zu",
+      "label": "isiZulu / isiNdebele",
+      "book": "UKristu eNgomeni",
+      "count": 300,
+      "sizeKB": 243
+    },
+    {
+      "code": "xh",
+      "label": "isiXhosa (Xhosa)",
+      "book": "UKristu Engomeni",
+      "count": 352,
+      "sizeKB": 285
+    },
+    {
+      "code": "bem",
+      "label": "Icibemba (Bemba)",
+      "book": "Klistu Mu Nyimbo",
+      "count": 311,
+      "sizeKB": 236
+    },
+    {
+      "code": "rw",
+      "label": "Ikinyarwanda",
+      "book": "Indirimbo zo Guhimbaza Imana",
+      "count": 500,
+      "sizeKB": 406
+    },
+    {
+      "code": "ki",
+      "label": "Gĩkũyũ (Kikuyu)",
+      "book": "Nyĩmbo cia Kũgooca Ngai",
+      "count": 299,
+      "sizeKB": 226
+    },
+    {
+      "code": "luo",
+      "label": "Dholuo",
+      "book": "Wende Nyasaye",
+      "count": 332,
+      "sizeKB": 275
+    },
+    {
+      "code": "guz",
+      "label": "Ekegusii",
+      "book": "Ogotera kwa Nyasae",
+      "count": 371,
+      "sizeKB": 290
+    },
+    {
+      "code": "kln",
+      "label": "Kalenjin",
+      "book": "Tienwogikab Kalyet",
+      "count": 245,
+      "sizeKB": 181
+    },
+    {
+      "code": "kam",
+      "label": "Kĩkamba (Kamba)",
+      "book": "Mbathi sya Kũmũtaĩa Ngai",
+      "count": 469,
+      "sizeKB": 438
+    },
+    {
+      "code": "mas",
+      "label": "Maa (Maasai)",
+      "book": "Maasai SDA Hymnal",
+      "count": 243,
+      "sizeKB": 188
+    },
+    {
+      "code": "nso",
+      "label": "Sepedi",
+      "book": "Keresete Mo Kopelong",
+      "count": 303,
+      "sizeKB": 201
+    },
+    {
+      "code": "st",
+      "label": "Sesotho (Sotho)",
+      "book": "Keresete Pineng",
+      "count": 300,
+      "sizeKB": 225
+    },
+    {
+      "code": "to",
+      "label": "Chitonga (Tonga)",
+      "book": "Kristu Mu Nyimbo (Tonga)",
+      "count": 341,
+      "sizeKB": 252
+    },
+    {
+      "code": "tn",
+      "label": "Setswana (Tswana)",
+      "book": "Keresete Mo Kopelong (Tswana)",
+      "count": 300,
+      "sizeKB": 263
+    },
+    {
+      "code": "tum",
+      "label": "Chitumbuka (Tumbuka)",
+      "book": "Khristu Mu Nyimbo (Tumbuka)",
+      "count": 372,
+      "sizeKB": 275
+    },
+    {
+      "code": "tw",
+      "label": "Twi",
+      "book": "Kristo Nnwom",
+      "count": 770,
+      "sizeKB": 551
+    },
+    {
+      "code": "ve",
+      "label": "Tshivenḓa (Venda)",
+      "book": "Kirisite Kha Nyimbo",
+      "count": 306,
+      "sizeKB": 257
+    },
+    {
+      "code": "ts",
+      "label": "Xitsonga",
+      "book": "Kriste Eka Tinsimu",
+      "count": 311,
+      "sizeKB": 267
+    }
+  ]
+}

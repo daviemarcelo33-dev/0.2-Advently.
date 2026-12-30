@@ -1,0 +1,8 @@
+{
+  "name": "Remix ADVENTLY",
+  "description": "Global Christian social, faith, learning, music, mission, and community Progressive Web App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
